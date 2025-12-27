@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1766854625 source:c:\users\user\documents\strukturdatatugas\bstmahasiswa\bstmahasiswa.cpp
+	"BSTMahasiswa.h"
+
+1766853639 c:\users\user\documents\strukturdatatugas\bstmahasiswa\bstmahasiswa.h
+	<iostream>
+	<string>
+	<queue>
+
+1766853668 source:c:\users\user\documents\strukturdatatugas\bstmahasiswa\main.cpp
+	"BSTMahasiswa.h"
+
